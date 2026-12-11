@@ -2,8 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3-blue) ![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-orange) ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-blue) ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange)
 
-**Deep Learning Project 3 | AI Use Cases**  
-SRH University of Applied Sciences, Leipzig | December 2026
+Team: Suraj Maji and Gowtham Rajasekaran
 
 ## Project overview
 
