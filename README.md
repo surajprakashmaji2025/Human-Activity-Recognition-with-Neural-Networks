@@ -1,8 +1,5 @@
 # Human Activity Recognition with Neural Networks
 
-**Deep Learning Project 3 – AI Use Cases**  
-SRH University of Applied Sciences, Leipzig | December 2026
-
 **Team:** Suraj Maji and Gowtham Rajasekaran
 
 ## 1. Project overview
