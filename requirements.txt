@@ -1,0 +1,13 @@
+# Direct dependencies for the TensorFlow notebook and local Jupyter execution.
+# Exact original Colab versions were not recorded in saved notebook outputs.
+# Install in a fresh supported Python environment (Python 3.11 recommended).
+numpy
+pandas
+matplotlib
+scikit-learn
+joblib
+tensorflow
+keras
+threadpoolctl
+ipython
+jupyterlab
